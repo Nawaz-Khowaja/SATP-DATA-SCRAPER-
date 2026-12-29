@@ -1,0 +1,762 @@
+
+=================================================================
+DATASET: Fatalities
+URL: https://www.satp.org/datasheet-terrorist-attack/fatalities/Pakistan
+=================================================================
+HTTP STATUS: 200
+PAGE TITLE: datasheet-terrorist-attack-fatalities
+NUMBER OF TABLES: 4
+
+TABLE 1
+ROWS: 1
+Data View | Graph View | Chart View | Map view
+
+TABLE 2
+ROWS: 29
+Year | Incidents of Killing | Civilians | Security Forces | Terrorists/Insurgents/Extremists | Not Specified | Total
+2000* | 65 | 137 | 8 | 20 | 1 | 166
+2001 | 110 | 190 | 31 | 26 | 48 | 295
+2002 | 103 | 148 | 20 | 65 | 24 | 257
+
+TABLE 3
+ROWS: 0
+
+TABLE 4
+ROWS: 1
+ | 
+
+RELEVANT DATASET LINKS:
+Data Sheet: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-capitalregion-kabul
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-kapisa
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-kunar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-laghman
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-nangarhar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-nuristan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-panjsher
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-parwan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-badakhshan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-baghlan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-balkh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-faryab
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-jowzjan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-kunduz
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-samangan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-sarepul
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-takhar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southafghanistan-daykundi
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southafghanistan-kandahar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southafghanistan-uruzgan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southafghanistan-zabul
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southwestafghanistan-helmand
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southwestafghanistan-nimroz
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-bamyan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-ghazni
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-khost
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-logar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-paktika
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-paktiya
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-wardak
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-westafghanistan-badghis
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-westafghanistan-farah
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-westafghanistan-ghor
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-westafghanistan-herat
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bangladesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bangladesh-islamistterrorism
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bangladesh-leftwingextremism
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bhutan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bhutan-central
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bhutan-eastern
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bhutan-southern
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bhutan-western
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-jammukashmir
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-andhrapradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-bihar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-chhattisgarh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-goa
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-gujarat
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-haryana
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-jharkhand
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-karnataka
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-kerala
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-madhyapradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-maharashtra
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-odisha
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-rajasthan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-tamilnadu
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-telangana
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-uttarpradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-uttarakhand
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-westbengal
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-arunachalpradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-assam
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-manipur
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-meghalaya
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-mizoram
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-nagaland
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-tripura
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-punjab
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-andhrapradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-bihar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-chandigarhut
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-chhattisgarh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-delhi
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-goa
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-gujarat
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-haryana
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-himachalpradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-jharkhand
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-karnataka
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-kerala
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-madhyapradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-maharashtra
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-odisha
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-pondicherry
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-rajasthan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-sikkim
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-tamilnadu
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-telangana
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-uttarpradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-uttarakhand
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-westbengal
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-dhekunusouth
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-mathidhekunuuppersouth
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-mathiuthuruuppernorth
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-medhucentral
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-medhudhekunusouthcentral
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-medhuuthurunorthcentral
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-uthurunorth
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno1
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno2
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno3
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno4
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno5
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno6
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno7
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-balochistan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-fata
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-islamabadcapitalterritory
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-khyberpakhtunkhwa
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-pakistanoccupiedkashmir-azadkashmir
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-pakistanoccupiedkashmir-gilgitbaltistan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-punjab
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-sindh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-centralprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-easternprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-northcentralprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-northwesternprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-northernprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-sabaragamuaprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-southernprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-uvaprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-westernprovince
+Fatalities: https://www.satp.org/datasheet-terrorist-attack/fatalities/Pakistan
+Major incidents: https://www.satp.org/datasheet-terrorist-attack/major-incidents/Pakistan
+Suicide Attacks: https://www.satp.org/datasheet-terrorist-attack/suicide-attacks/Pakistan
+Arms Recovery: https://www.satp.org/datasheet-terrorist-attack/recovery-of-arms/Pakistan
+Explosions: https://www.satp.org/datasheet-terrorist-attack/explosions/Pakistan
+Arrest: https://www.satp.org/datasheet-terrorist-attack/arrest/Pakistan
+Surrender: https://www.satp.org/datasheet-terrorist-attack/surrender/Pakistan
+Other Data: https://www.satp.org/datasheet-terrorist-attack/other-data/Pakistan
+Number of Terrorism Related Incidents: https://www.satp.org/datasheet-terrorist-attack/incidents-data/Pakistan
+Official Data: https://www.satp.org/datasheet-terrorist-attack/official-data/Pakistan
+Archive Data: https://www.satp.org/datasheet-terrorist-attack/reference-data/Pakistan
+
+FORM AND INPUT INFORMATION:
+FORM ACTION: ./Pakistan
+input | name=__EVENTTARGET | type=hidden
+input | name=__EVENTARGUMENT | type=hidden
+input | name=__VIEWSTATE | type=hidden
+input | name=__VIEWSTATEGENERATOR | type=hidden
+input | name=__SCROLLPOSITIONX | type=hidden
+input | name=__SCROLLPOSITIONY | type=hidden
+input | name=__EVENTVALIDATION | type=hidden
+input | name=None | type=text
+input | name=keyword | type=text
+input | name=startdate | type=text
+input | name=enddate | type=text
+input | name=ctl00$ucHeader$txtKeywordAllSearch | type=text
+input | name=ctl00$ucHeader$txtStartDateAllSearch | type=text
+input | name=ctl00$ucHeader$txtEndDateAllSearch | type=text
+input | name=ctl00$hfSection | type=hidden
+input | name=ctl00$ContentPlaceHolder1$txtGraphViewFD | type=text
+input | name=ctl00$ContentPlaceHolder1$txtGraphViewTD | type=text
+input | name=ctl00$ContentPlaceHolder1$hdnCountryId | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnZoneId | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnStateId | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnDistrictId | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnState | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnZone | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnDistrict | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnLayer | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnMapZoom | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnLLatitude | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnLLongitude | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnCountryName | type=hidden
+input | name=ctl00$ucFooter$txtEmail | type=text
+input | name=ctl00$ucFooter$btnSubscribe | type=submit
+FORM ACTION: None
+input | name=None | type=text
+
+=================================================================
+DATASET: Other Data
+URL: https://www.satp.org/datasheet-terrorist-attack/other-data/pakistan
+=================================================================
+HTTP STATUS: 200
+PAGE TITLE: datasheet-terrorist-attack-other-data
+NUMBER OF TABLES: 17
+
+TABLE 1
+ROWS: 71
+Numeric Data
+1 | Attacks on Ahmadis
+2 | Attacks on Air Force Personnel
+3 | Attacks on Army Personnel
+
+TABLE 2
+ROWS: 69
+Text Data
+1 | Attacks on Ahmadis
+2 | Attacks on Air Force Personnel
+3 | Attacks on Army Personnel
+
+TABLE 3
+ROWS: 1
+1 | Civilians Data
+
+TABLE 4
+ROWS: 1
+2 | Not Specified Data
+
+TABLE 5
+ROWS: 1
+3 | Security Forces Data
+
+TABLE 6
+ROWS: 1
+4 | Terrorist Data
+
+TABLE 7
+ROWS: 1
+1 | Budget Allocation
+
+TABLE 8
+ROWS: 1
+2 | Court Proceedings
+
+TABLE 9
+ROWS: 1
+3 | Hostage
+
+TABLE 10
+ROWS: 1
+4 | Report
+
+TABLE 11
+ROWS: 1
+5 | Statement
+
+TABLE 12
+ROWS: 1
+6 | Talks (Bilateral/Multilateral)
+
+TABLE 13
+ROWS: 1
+7 | Talks (Peace Talks)
+
+TABLE 14
+ROWS: 1
+8 | Threats/Warnings
+
+TABLE 15
+ROWS: 25
+Numeric Data
+1 | Attacks on Civilian Infrastructure
+2 | Attacks on Ethnic Minorities
+3 | Attacks on Government Affiliated Militias
+
+TABLE 16
+ROWS: 25
+Text Data
+1 | Attacks on Civilian Infrastructure
+2 | Attacks on Ethnic Minorities
+3 | Attacks on Government Affiliated Militias
+
+TABLE 17
+ROWS: 1
+ | 
+
+RELEVANT DATASET LINKS:
+Data Sheet: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-capitalregion-kabul
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-kapisa
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-kunar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-laghman
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-nangarhar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-nuristan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-panjsher
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-eastafghanistan-parwan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-badakhshan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-baghlan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-balkh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-faryab
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-jowzjan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-kunduz
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-samangan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-sarepul
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-northafghanistan-takhar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southafghanistan-daykundi
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southafghanistan-kandahar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southafghanistan-uruzgan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southafghanistan-zabul
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southwestafghanistan-helmand
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southwestafghanistan-nimroz
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-bamyan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-ghazni
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-khost
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-logar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-paktika
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-paktiya
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-southeastafghanistan-wardak
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-westafghanistan-badghis
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-westafghanistan-farah
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-westafghanistan-ghor
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/afghanistan-westafghanistan-herat
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bangladesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bangladesh-islamistterrorism
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bangladesh-leftwingextremism
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bhutan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bhutan-central
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bhutan-eastern
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bhutan-southern
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/bhutan-western
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-jammukashmir
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-andhrapradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-bihar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-chhattisgarh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-goa
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-gujarat
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-haryana
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-jharkhand
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-karnataka
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-kerala
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-madhyapradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-maharashtra
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-odisha
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-rajasthan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-tamilnadu
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-telangana
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-uttarpradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-uttarakhand
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-maoistinsurgency-westbengal
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-arunachalpradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-assam
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-manipur
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-meghalaya
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-mizoram
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-nagaland
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-insurgencynortheast-tripura
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-punjab
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-andhrapradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-bihar
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-chandigarhut
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-chhattisgarh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-delhi
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-goa
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-gujarat
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-haryana
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-himachalpradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-jharkhand
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-karnataka
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-kerala
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-madhyapradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-maharashtra
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-odisha
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-pondicherry
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-rajasthan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-sikkim
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-tamilnadu
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-telangana
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-uttarpradesh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-uttarakhand
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-islamistotherconflicts-westbengal
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-dhekunusouth
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-mathidhekunuuppersouth
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-mathiuthuruuppernorth
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-medhucentral
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-medhudhekunusouthcentral
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-medhuuthurunorthcentral
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/maldives-na-uthurunorth
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno1
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno2
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno3
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno4
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno5
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno6
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/nepal-na-provinceno7
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-balochistan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-fata
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-islamabadcapitalterritory
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-khyberpakhtunkhwa
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-pakistanoccupiedkashmir-azadkashmir
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-pakistanoccupiedkashmir-gilgitbaltistan
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-punjab
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan-sindh
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-centralprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-easternprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-northcentralprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-northwesternprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-northernprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-sabaragamuaprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-southernprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-uvaprovince
+Data Sheets: https://www.satp.org/datasheet-terrorist-attack/fatalities/srilanka-na-westernprovince
+Major incidents: https://www.satp.org/datasheet-terrorist-attack/major-incidents/pakistan
+Suicide Attacks: https://www.satp.org/datasheet-terrorist-attack/suicide-attacks/pakistan
+Arms Recovery: https://www.satp.org/datasheet-terrorist-attack/recovery-of-arms/pakistan
+Explosions: https://www.satp.org/datasheet-terrorist-attack/explosions/pakistan
+Arrest: https://www.satp.org/datasheet-terrorist-attack/arrest/pakistan
+Surrender: https://www.satp.org/datasheet-terrorist-attack/surrender/pakistan
+Other Data: https://www.satp.org/datasheet-terrorist-attack/other-data/pakistan
+Number of Terrorism Related Incidents: https://www.satp.org/datasheet-terrorist-attack/incidents-data/pakistan
+Official Data: https://www.satp.org/datasheet-terrorist-attack/official-data/pakistan
+Archive Data: https://www.satp.org/datasheet-terrorist-attack/reference-data/pakistan
+
+FORM AND INPUT INFORMATION:
+FORM ACTION: ./pakistan
+input | name=__EVENTTARGET | type=hidden
+input | name=__EVENTARGUMENT | type=hidden
+input | name=__VIEWSTATE | type=hidden
+input | name=__VIEWSTATEGENERATOR | type=hidden
+input | name=__SCROLLPOSITIONX | type=hidden
+input | name=__SCROLLPOSITIONY | type=hidden
+input | name=__EVENTVALIDATION | type=hidden
+input | name=None | type=text
+input | name=keyword | type=text
+input | name=startdate | type=text
+input | name=enddate | type=text
+input | name=ctl00$ucHeader$txtKeywordAllSearch | type=text
+input | name=ctl00$ucHeader$txtStartDateAllSearch | type=text
+input | name=ctl00$ucHeader$txtEndDateAllSearch | type=text
+input | name=ctl00$hfSection | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnSectionName | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnCountryId | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnZoneId | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnStateId | type=hidden
+input | name=ctl00$ContentPlaceHolder1$hdnDistrictId | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl00$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl00$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl01$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl01$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl02$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl02$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl03$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl03$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl04$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl04$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl05$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl05$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl06$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl06$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl07$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl07$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl08$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl08$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl09$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl09$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl10$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl10$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl11$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl11$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl12$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl12$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl13$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl13$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl14$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl14$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl15$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl15$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl16$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl16$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl17$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl17$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl18$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl18$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl19$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl19$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl20$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl20$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl21$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl21$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl22$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl22$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl23$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl23$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl24$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl24$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl25$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl25$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl26$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl26$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl27$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl27$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl28$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl28$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl29$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl29$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl30$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl30$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl31$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl31$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl32$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl32$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl33$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl33$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl34$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl34$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl35$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl35$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl36$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl36$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl37$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl37$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl38$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl38$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl39$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl39$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl40$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl40$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl41$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl41$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl42$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl42$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl43$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl43$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl44$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl44$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl45$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl45$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl46$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl46$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl47$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl47$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl48$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl48$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl49$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl49$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl50$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl50$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl51$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl51$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl52$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl52$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl53$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl53$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl54$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl54$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl55$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl55$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl56$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl56$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl57$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl57$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl58$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl58$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl59$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl59$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl60$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl60$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl61$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl61$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl62$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl62$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl63$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl63$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl64$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl64$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl65$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl65$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl66$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl66$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl67$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl67$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl68$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl68$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl69$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptNumericData$ctl69$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl00$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl01$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl02$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl03$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl04$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl05$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl06$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl07$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl08$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl09$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl10$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl11$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl12$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl13$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl14$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl15$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl16$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl17$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl18$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl19$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl20$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl21$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl22$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl23$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl24$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl25$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl26$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl27$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl28$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl29$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl30$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl31$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl32$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl33$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl34$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl35$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl36$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl37$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl38$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl39$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl40$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl41$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl42$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl43$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl44$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl45$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl46$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl47$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl48$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl49$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl50$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl51$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl52$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl53$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl54$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl55$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl56$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl57$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl58$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl59$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl60$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl61$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl62$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl63$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl64$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl65$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl66$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOtherData$ctl67$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyNumericData$ctrl0$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyNumericData$ctrl0$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyNumericData$ctrl1$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyNumericData$ctrl1$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyNumericData$ctrl2$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyNumericData$ctrl2$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyNumericData$ctrl3$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyNumericData$ctrl3$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyTextData$ctrl0$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyTextData$ctrl1$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyTextData$ctrl2$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyTextData$ctrl3$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyTextData$ctrl4$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyTextData$ctrl5$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyTextData$ctrl6$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$lvOnlyTextData$ctrl7$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl00$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl00$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl01$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl01$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl02$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl02$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl03$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl03$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl04$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl04$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl05$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl05$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl06$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl06$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl07$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl07$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl08$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl08$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl09$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl09$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl10$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl10$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl11$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl11$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl12$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl12$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl13$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl13$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl14$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl14$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl15$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl15$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl16$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl16$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl17$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl17$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl18$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl18$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl19$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl19$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl20$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl20$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl21$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl21$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl22$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl22$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl23$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataN$ctl23$hdnKey | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl00$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl01$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl02$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl03$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl04$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl05$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl06$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl07$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl08$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl09$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl10$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl11$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl12$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl13$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl14$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl15$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl16$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl17$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl18$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl19$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl20$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl21$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl22$hdnTitle | type=hidden
+input | name=ctl00$ContentPlaceHolder1$rptOnlyTextDataT$ctl23$hdnTitle | type=hidden
+input | name=ctl00$ucFooter$txtEmail | type=text
+input | name=ctl00$ucFooter$btnSubscribe | type=submit
+FORM ACTION: None
+input | name=None | type=text

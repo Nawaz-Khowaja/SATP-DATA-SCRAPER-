@@ -1,0 +1,217 @@
+from datetime import datetime
+from pathlib import Path
+import re
+from urllib.parse import urljoin
+import requests
+from bs4 import BeautifulSoup
+from openpyxl import Workbook
+
+BASE_SATP_URL = "https://www.satp.org/"
+
+# Adjust paths/patterns to match the exact SATP Pakistan pages you inspect
+# Available placeholders: {year}, {start_year}, {end_year}, {slug}
+DATASET_URL_TEMPLATES = {
+    "Fatalities": [
+        "https://www.satp.org/datasheet-terrorist-attack/fatalities/pakistan{year}.htm",
+        "https://www.satp.org/satporgtp/countries/pakistan/database/casualties.htm",
+    ],
+    "Major Incidents": [
+        "https://www.satp.org/satporgtp/countries/pakistan/database/majorincidents.htm",
+    ],
+    "Suicide Attacks": [
+        "https://www.satp.org/satporgtp/countries/pakistan/database/suicideattacks.htm",
+    ],
+    "Arms Recovery": [
+        "https://www.satp.org/satporgtp/countries/pakistan/database/arms_recovery.htm",
+    ],
+    "Explosions": [
+        "https://www.satp.org/satporgtp/countries/pakistan/database/explosions.htm",
+    ],
+    "Arrests": [
+        "https://www.satp.org/satporgtp/countries/pakistan/database/arrests.htm",
+    ],
+    "Surrenders": [
+        "https://www.satp.org/satporgtp/countries/pakistan/database/surrenders.htm",
+    ],
+    "Other Data": [
+        "https://www.satp.org/satporgtp/countries/pakistan/database/",
+    ],
+    "Terrorism-related Incidents": [
+        "https://www.satp.org/satporgtp/countries/pakistan/database/",
+    ],
+    "Official Data": [
+        "https://www.satp.org/satporgtp/countries/pakistan/database/",
+    ],
+    "Archive Data": [
+        "https://www.satp.org/satporgtp/countries/pakistan/database/",
+    ],
+}
+
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/124.0.0.0 Safari/537.36"
+    )
+}
+
+
+def _clean_text(text: str) -> str:
+    return re.sub(r"\s+", " ", text or "").strip()
+
+
+def _safe_sheet_title(name: str, used_titles: set[str]) -> str:
+    cleaned = re.sub(r"[\\/*?:\[\]]", "_", name).strip()[:31] or "Sheet"
+    candidate = cleaned
+    counter = 2
+    while candidate in used_titles:
+        suffix = f"_{counter}"
+        candidate = f"{cleaned[: 31 - len(suffix)]}{suffix}"
+        counter += 1
+    used_titles.add(candidate)
+    return candidate
+
+
+def _candidate_urls_for_dataset(dataset: str, start_year: int, end_year: int) -> list[str]:
+    templates = DATASET_URL_TEMPLATES.get(dataset, [])
+    urls: list[str] = []
+    seen: set[str] = set()
+
+    for tpl in templates:
+        if "{year}" in tpl:
+            for yr in range(start_year, end_year + 1):
+                url = tpl.format(
+                    year=yr,
+                    start_year=start_year,
+                    end_year=end_year,
+                )
+                if url not in seen:
+                    seen.add(url)
+                    urls.append(url)
+        else:
+            url = tpl.format(start_year=start_year, end_year=end_year)
+            if url not in seen:
+                seen.add(url)
+                urls.append(url)
+
+    return urls
+
+
+def _extract_rows_from_html(
+    html: str,
+    source_url: str,
+    dataset: str,
+    start_year: int,
+    end_year: int,
+) -> list[list[str]]:
+    soup = BeautifulSoup(html, "html.parser")
+    rows: list[list[str]] = []
+
+    # 1. Extract HTML table rows first
+    for table in soup.find_all("table"):
+        for tr in table.find_all("tr"):
+            cells = [_clean_text(td.get_text(" ", strip=True)) for td in tr.find_all(["th", "td"])]
+            cells = [c for c in cells if c]
+            if len(cells) >= 2:
+                rows.append([dataset, f"{start_year}-{end_year}", source_url] + cells)
+
+    # 2. Fallback to list items or paragraphs if no multi-cell tables exist
+    if not rows:
+        for li in soup.find_all("li"):
+            txt = _clean_text(li.get_text(" ", strip=True))
+            if len(txt) > 15:
+                rows.append([dataset, f"{start_year}-{end_year}", source_url, txt])
+
+    return rows
+
+
+def download_and_export_workbook(
+    selected_datasets: list[str],
+    start_year: int,
+    end_year: int,
+    output_folder: Path,
+    on_progress=None,
+    on_log=None,
+    cancel_event=None,
+) -> Path:
+    """Fetch selected SATP datasets and write one combined .xlsx workbook."""
+
+    def log(msg: str) -> None:
+        if on_log:
+            on_log(msg)
+
+    def report(value: float, status: str) -> None:
+        if on_progress:
+            on_progress(value, status)
+
+    output_folder.mkdir(parents=True, exist_ok=True)
+    stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    workbook_path = output_folder / f"SATP_Pakistan_{start_year}_{end_year}_{stamp}.xlsx"
+
+    wb = Workbook()
+    default_sheet = wb.active
+    used_titles: set[str] = set()
+
+    session = requests.Session()
+    session.headers.update(HEADERS)
+
+    total = max(len(selected_datasets), 1)
+    total_records = 0
+
+    for idx, dataset in enumerate(selected_datasets):
+        if cancel_event and cancel_event.is_set():
+            log("Download cancelled by user.")
+            report(0.0, "Cancelled.")
+            return workbook_path
+
+        base_pct = (idx / total) * 90.0
+        report(base_pct, f"Fetching {dataset} ({idx + 1}/{total})...")
+        log(f"Starting dataset: {dataset}")
+
+        sheet_title = _safe_sheet_title(dataset, used_titles)
+        ws = wb.create_sheet(title=sheet_title)
+        ws.append(["Dataset", "Year Range", "Source URL", "Col 1", "Col 2", "Col 3", "Col 4"])
+
+        dataset_rows: list[list[str]] = []
+        urls = _candidate_urls_for_dataset(dataset, start_year, end_year)
+
+        for url in urls:
+            if cancel_event and cancel_event.is_set():
+                break
+            try:
+                resp = session.get(url, timeout=20)
+                if resp.status_code == 200 and resp.text.strip():
+                    extracted = _extract_rows_from_html(
+                        resp.text, url, dataset, start_year, end_year
+                    )
+                    log(f"  {url} -> {len(extracted)} row(s)")
+                    dataset_rows.extend(extracted)
+                else:
+                    log(f"  {url} -> HTTP {resp.status_code}")
+            except requests.RequestException as exc:
+                log(f"  {url} -> Request error: {exc}")
+
+        if dataset_rows:
+            for r in dataset_rows:
+                ws.append(r)
+            total_records += len(dataset_rows)
+        else:
+            ws.append([
+                dataset,
+                f"{start_year}-{end_year}",
+                urls[0] if urls else BASE_SATP_URL,
+                "No records parsed; verify SATP URL template in satp_fetcher.py",
+            ])
+
+        end_pct = ((idx + 1) / total) * 90.0
+        report(end_pct, f"Completed {dataset} ({len(dataset_rows)} rows).")
+
+    # Remove initial empty sheet if we created at least one dataset tab
+    if wb.sheetnames and default_sheet.title in wb.sheetnames and len(wb.sheetnames) > 1:
+        wb.remove(default_sheet)
+
+    report(95.0, "Saving combined Excel workbook...")
+    wb.save(workbook_path)
+    report(100.0, f"Done — saved {total_records} parsed row(s) to {workbook_path.name}")
+    log(f"Exported workbook: {workbook_path}")
+    return workbook_path
